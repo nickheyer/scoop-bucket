@@ -1,25 +1,22 @@
 {
-    "version": "1.2.1",
+    "version": "2.0.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nickheyer/icebath/releases/download/v1.2.1/icebath_1.2.1_windows_amd64.zip",
+            "url": "https://github.com/nickheyer/icebath/releases/download/v2.0.2/icebath_2.0.2_windows_amd64.zip",
             "bin": [
                 "icebath.exe"
             ],
-            "hash": "f5924f28a97bcd3df1e00b38be0276533562bf3fe51732d5c2d93fc3b4256432"
+            "hash": "aedec82516ec1b288c2b59282f6ea715d1abe9d2f0d7a1ca8bda581e3ecb13cc"
         },
         "arm64": {
-            "url": "https://github.com/nickheyer/icebath/releases/download/v1.2.1/icebath_1.2.1_windows_arm64.zip",
+            "url": "https://github.com/nickheyer/icebath/releases/download/v2.0.2/icebath_2.0.2_windows_arm64.zip",
             "bin": [
                 "icebath.exe"
             ],
-            "hash": "1365d521d602a954b65ea63e1e7d244473206de42c1562dcb1b1bd0b483d2ce7"
+            "hash": "eb68ca90ba843c6ed66a7da4aedc123c919684ddc314a9e17aba0aa83412ec0e"
         }
     },
     "homepage": "https://icebath.app",
     "license": "MIT",
-    "description": "Tiling agentic harness and netrunner toolkit",
-    "post_install": [
-        "Set-Content -Path \"$dir\\.install_method\" -Value 'scoop' -Encoding ascii"
-    ]
+    "description": "A tiling agentic harness and netrunner toolkit"
 }

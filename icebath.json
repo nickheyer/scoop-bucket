@@ -1,19 +1,19 @@
 {
-    "version": "2.0.2",
+    "version": "2.0.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nickheyer/icebath/releases/download/v2.0.2/icebath_2.0.2_windows_amd64.zip",
+            "url": "https://github.com/nickheyer/icebath/releases/download/v2.0.3/icebath_2.0.3_windows_amd64.zip",
             "bin": [
                 "icebath.exe"
             ],
-            "hash": "aedec82516ec1b288c2b59282f6ea715d1abe9d2f0d7a1ca8bda581e3ecb13cc"
+            "hash": "9ff187ac24e9605a4efc93cd5ec1fe6ee0b7f59e5dc3d9c0e37fd2bae6f302e8"
         },
         "arm64": {
-            "url": "https://github.com/nickheyer/icebath/releases/download/v2.0.2/icebath_2.0.2_windows_arm64.zip",
+            "url": "https://github.com/nickheyer/icebath/releases/download/v2.0.3/icebath_2.0.3_windows_arm64.zip",
             "bin": [
                 "icebath.exe"
             ],
-            "hash": "eb68ca90ba843c6ed66a7da4aedc123c919684ddc314a9e17aba0aa83412ec0e"
+            "hash": "53ef86bb50b5c166ee54ce6a067c743ada550625320dbf0174b95c153b2c9baa"
         }
     },
     "homepage": "https://icebath.app",
